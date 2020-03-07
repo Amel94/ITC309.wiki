@@ -5,8 +5,8 @@ Iteration Plan
 Milestone 	 Date
 Iteration start	13/11/2019
 Eye to Eye Interaction (Meeting)	13/11/2019
-Commitment to engagement throughout the Project	20/11/2019
-Next Meet-up Finalized 	22/11/2019
+Commitment to engagement throughout the Project	10/02/2019
+Next Meet-up Finalized 	11/03/2020
 
 2.	High – Level Objectives
 •	Members (contributor) will work on each dedicated task assign for them and work as a squad to achieve common project goal.
